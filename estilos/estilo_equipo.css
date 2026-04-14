@@ -1,0 +1,50 @@
+body {
+    font-family: 'Lato', sans-serif;
+    text-align: center;
+    margin: 0;
+}
+
+#equipo {
+    background-color: #673ab7;
+    color: white;
+    padding: 20px;
+    margin-top: 0;
+}
+
+#equipo-imagen {
+    height: 150px;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+    margin: 20px 0;
+}
+
+#entrenador {
+    color: #673ab7;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+#jugadores {
+    border-collapse: collapse;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 70%;
+    margin-bottom: 50px;
+}
+
+#jugadores th {
+    background-color: #673ab7;
+    color: white;
+}
+
+#jugadores th, #jugadores td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+#jugadores tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
